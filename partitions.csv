@@ -1,0 +1,5 @@
+# Name,   Type, SubType, Offset,  Size
+# Một ứng dụng 12 MB (flash 16 MB): đủ chỗ cho bộ ảnh nhân vật (1,7 MB) và các đoạn hoạt hình (khoảng 5 MB mỗi đoạn) nhúng trong firmware
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 0xC00000,
